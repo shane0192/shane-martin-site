@@ -1,0 +1,9 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="16" y="16" width="16" height="16" rx="8" transform="rotate(180 16 16)" fill="url(#paint0_linear_618_895)"/>
+<defs>
+<linearGradient id="paint0_linear_618_895" x1="29.5347" y1="20.1258" x2="14.954" y2="20.4573" gradientUnits="userSpaceOnUse">
+<stop stop-color="#275CF6"/>
+<stop offset="1" stop-color="#519BF8"/>
+</linearGradient>
+</defs>
+</svg>
